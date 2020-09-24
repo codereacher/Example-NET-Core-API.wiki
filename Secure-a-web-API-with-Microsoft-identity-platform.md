@@ -1,0 +1,1 @@
+This article explains how to secure a web API with Microsoft identity platform.
