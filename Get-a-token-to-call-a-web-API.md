@@ -1,0 +1,1 @@
+This article explains how to get a token from Microsoft identity platform for a web API.
