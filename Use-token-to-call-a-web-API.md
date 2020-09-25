@@ -1,0 +1,1 @@
+This article explains how to use a token to call a web API that is secured by Microsoft identity platform.
