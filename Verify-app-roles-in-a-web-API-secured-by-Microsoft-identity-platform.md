@@ -1,0 +1,1 @@
+This article explains how to verify app roles in a web API that is secured by Microsoft identity platform.
