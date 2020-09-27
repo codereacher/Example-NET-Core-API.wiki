@@ -1,0 +1,1 @@
+This article explains how to add permissions for an app to access a web API that is secured by Microsoft identity platform.
