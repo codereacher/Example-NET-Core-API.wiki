@@ -6,4 +6,23 @@ This article explains how to secure a web API with Microsoft identity platform.
 
 2. Go to **Azure Active Directory.**
 
-3. ...
+3. Go to **App registrations** and then add a new registration. If the web API will only be accessed by client apps on behalf of themselves and not on behalf of a signed-in user, then don't enter a redirect URI.
+
+## **Add application permissions**
+
+1. Go to the **Manifest** of the app registration.
+
+2. Add app roles targeted towards an Application. App roles are treated as application permissions.
+
+"appRoles": [
+    {
+      "allowedMemberTypes": [
+        "Application"
+      ],
+      "displayName": "Allows the app to read and write book data without a signed-in user.",
+      "id": "47ea1575-859a-4941-89c9-0f7a6c30beac",
+      "isEnabled": true,
+      "description": "Read and write book data without a signed-in user.",
+      "value": "Book.ReadWrite.All"
+    }
+  ],
