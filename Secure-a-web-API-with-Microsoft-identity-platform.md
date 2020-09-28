@@ -12,9 +12,20 @@ This article explains how to secure a web API with Microsoft identity platform.
 
 1. Go to the **Manifest** of the app registration.
 
-2. Add app roles targeted towards an Application. App roles are treated as application permissions.
+2. Add app roles targeted towards an Application. These app roles are treated as application permissions.
 
+```XML
 "appRoles": [
+    {
+      "allowedMemberTypes": [
+        "Application"
+      ],
+      "displayName": "Allows the app to read book data without a signed-in user.",
+      "id": "35td1280-462b-7240-39c1-8p4a2c50b7rn",
+      "isEnabled": true,
+      "description": "Read book data without a signed-in user.",
+      "value": "Book.Read.All"
+    },
     {
       "allowedMemberTypes": [
         "Application"
@@ -26,3 +37,4 @@ This article explains how to secure a web API with Microsoft identity platform.
       "value": "Book.ReadWrite.All"
     }
   ],
+```
