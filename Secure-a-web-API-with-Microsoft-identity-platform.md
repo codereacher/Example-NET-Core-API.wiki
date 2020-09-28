@@ -38,3 +38,6 @@ This article explains how to secure a web API with Microsoft identity platform.
     }
   ],
 ```
+
+## **Verify app roles**
+Read the article: [Verify app roles in a web API secured by Microsoft identity platform](Verify-app-roles-in-a-web-API-secured-by-Microsoft-identity-platform)
