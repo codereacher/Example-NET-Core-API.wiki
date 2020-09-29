@@ -41,7 +41,7 @@ This article explains how to secure a web API with Microsoft identity platform.
 
 ## **Add token validation code**
 
-The following example uses C#.
+The following examples are for ASP.NET Core web API.
 
 ...
 
