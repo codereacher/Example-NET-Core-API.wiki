@@ -41,10 +41,27 @@ This article explains how to secure a web API with Microsoft identity platform.
 
 ## **Add token validation code**
 
-The following examples are for ASP.NET Core web API.
+The following examples are for ASP.NET Core.
 
 ...
 
 
 ## **Verify app roles**
-Read the article: [Verify app roles in a web API secured by Microsoft identity platform](Verify-app-roles-in-a-web-API-secured-by-Microsoft-identity-platform)
+
+In ASP.NET Core, add roles to the Authorize attribute at the controller and/or action level.
+
+```C#
+[Authorize]
+public class BooksController : Controller
+{
+    [Authorize(Roles = "Book.Read.All, Book.ReadWrite.All")]
+    public ActionResult GetBooks()
+    {
+    }
+
+    [Authorize(Roles = "Book.ReadWrite.All")]
+    public ActionResult UpdateBook(string bookId)
+    {
+    }
+}
+```
