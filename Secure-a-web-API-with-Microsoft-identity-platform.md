@@ -10,7 +10,7 @@ This article explains how to secure a web API with Microsoft identity platform.
 
 > If the web API will only be accessed by client apps on behalf of themselves and not on behalf of a signed-in user, then don't enter a redirect URI.
 
-## **Add application permissions**
+## **Define app roles**
 
 1. Go to the **Manifest** of the app registration.
 
