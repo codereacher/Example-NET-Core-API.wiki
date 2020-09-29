@@ -39,5 +39,12 @@ This article explains how to secure a web API with Microsoft identity platform.
   ],
 ```
 
+## **Add token validation code**
+
+The following example uses C#.
+
+...
+
+
 ## **Verify app roles**
 Read the article: [Verify app roles in a web API secured by Microsoft identity platform](Verify-app-roles-in-a-web-API-secured-by-Microsoft-identity-platform)
