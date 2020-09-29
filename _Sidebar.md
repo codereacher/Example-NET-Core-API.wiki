@@ -1,4 +1,4 @@
-# ASP.NET Core web API and Microsoft identity platform
+# Web API and Microsoft identity platform
 
 [Secure a web API with Microsoft identity platform](Secure-a-web-API-with-Microsoft-identity-platform)
 
