@@ -6,7 +6,9 @@ This article explains how to secure a web API with Microsoft identity platform.
 
 2. Go to **Azure Active Directory.**
 
-3. Go to **App registrations** and then add a new registration. If the web API will only be accessed by client apps on behalf of themselves and not on behalf of a signed-in user, then don't enter a redirect URI.
+3. Go to **App registrations** and then add a new registration for the web API. 
+
+> If the web API will only be accessed by client apps on behalf of themselves and not on behalf of a signed-in user, then don't enter a redirect URI.
 
 ## **Add application permissions**
 
@@ -14,7 +16,8 @@ This article explains how to secure a web API with Microsoft identity platform.
 
 2. Add app roles targeted towards an Application. These app roles are treated as application permissions.
 
-```XML
+**Json**
+```json
 "appRoles": [
     {
       "allowedMemberTypes": [
@@ -50,6 +53,7 @@ The following examples are for ASP.NET Core.
 
 In ASP.NET Core, add roles to the Authorize attribute at the controller and/or action level.
 
+**C#**
 ```C#
 [Authorize]
 public class BooksController : Controller
