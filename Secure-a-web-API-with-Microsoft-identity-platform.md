@@ -1,4 +1,6 @@
 This article explains how to secure an ASP.NET Core web API with Microsoft identity platform.
+<br>
+<br>
 
 ## **Register an app in the Azure portal**
 
@@ -9,13 +11,15 @@ This article explains how to secure an ASP.NET Core web API with Microsoft ident
 3. Go to **App registrations** and then add a new registration for the web API. 
 
 > If the web API will only be accessed by client apps on behalf of themselves and not on behalf of a signed-in user, then don't enter a redirect URI.
-
+<br>
 
 ## **Define app roles**
 
+App roles are treated as application permissions.
+
 1. Go to the **Manifest** of the app registration.
 
-2. Add app roles targeted towards an Application. These app roles are treated as application permissions.
+2. Add app roles targeted towards an **Application.**
 
 **Json**
 ```json
@@ -42,13 +46,13 @@ This article explains how to secure an ASP.NET Core web API with Microsoft ident
     }
   ],
 ```
-
+<br>
 
 ## **Configure bearer token**
 
 1. Go to the **App Settings** of the web API.
 
-2. Add JwtBearer configuration code.
+2. Add configuration code.
 
 **Json**
 ```json
@@ -66,19 +70,19 @@ This article explains how to secure an ASP.NET Core web API with Microsoft ident
   "AllowedHosts": "*"
 }
 ```
-
+<br>
 
 ## **Add token validation code**
 
-The following examples are for ASP.NET Core.
+To be added...
 
-...
-
-
+<br>
 
 ## **Verify app roles**
 
-In ASP.NET Core, add roles to the Authorize attribute at the controller and/or action level.
+1. Go to a **Controller** of the web API.
+
+2. Add roles to the Authorize attribute at the controller and/or action level.
 
 **C#**
 ```C#
