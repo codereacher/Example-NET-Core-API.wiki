@@ -28,20 +28,20 @@ App roles are treated as application permissions.
       "allowedMemberTypes": [
         "Application"
       ],
-      "displayName": "Allows the app to read book data without a signed-in user.",
+      "description": "Allows the app to read book data without a signed-in user.",
       "id": "35td1280-462b-7240-39c1-8p4a2c50b7rn",
       "isEnabled": true,
-      "description": "Read book data without a signed-in user.",
+      "displayName": "Read book data",
       "value": "Book.Read.All"
     },
     {
       "allowedMemberTypes": [
         "Application"
       ],
-      "displayName": "Allows the app to read and write book data without a signed-in user.",
+      "description": "Allows the app to read and write book data without a signed-in user.",
       "id": "47ea1575-859a-4941-89c9-0f7a6c30beac",
       "isEnabled": true,
-      "description": "Read and write book data without a signed-in user.",
+      "displayName": "Read and write book data",
       "value": "Book.ReadWrite.All"
     }
   ],
