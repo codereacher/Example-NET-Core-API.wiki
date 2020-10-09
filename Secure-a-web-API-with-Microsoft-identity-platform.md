@@ -75,6 +75,10 @@ App roles are treated as application permissions.
 
 ## **Add JwtBearer middleware and token validation code**
 
+1. Go to the **Startup.cs** file of the web API.
+
+2. Add code to use JwtBearer middleware and validate the token.
+
 **C#**
 ```C#
 using Microsoft.AspNetCore.Authentication.JwtBearer;
