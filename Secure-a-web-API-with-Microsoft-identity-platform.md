@@ -60,7 +60,8 @@ App roles are treated as application permissions.
   "AzureAd": {
     "Instance": "https://login.microsoftonline.com/",
     "ClientId": "Add Client ID here",
-    "TenantId": "Add Tenant ID here"
+    "TenantId": "Add Tenant ID here",
+    "Issuer": "https://sts.windows.net/{Add Tenant ID here}/"
   },
   "Logging": {
     "LogLevel": {
@@ -72,9 +73,34 @@ App roles are treated as application permissions.
 ```
 <br>
 
-## **Add token validation code**
+## **Add JwtBearer middleware and token validation code**
 
-To be added...
+**C#**
+```C#
+using Microsoft.AspNetCore.Authentication.JwtBearer;
+
+public void ConfigureServices(IServiceCollection services)
+{
+  services.AddAuthentication(options =>
+  {
+    options.DefaultAuthenticateScheme = JwtBearerDefaults.AuthenticationScheme;
+    options.DefaultChallengeScheme = JwtBearerDefaults.AuthenticationScheme;
+  })
+  .AddJwtBearer(o =>
+  {
+    o.Authority = _configuration["AzureAd:Issuer"];
+    o.Audience = _configuration["AzureAd:ClientId"];
+    o.RequireHttpsMetadata = false;
+    o.TokenValidationParameters = new TokenValidationParameters
+    {
+      ValidateAudience = true,
+      ValidateIssuer = true,
+      ValidAudiences = new[] { o.Audience, "api://" + o.Audience },
+      RoleClaimType = System.Security.Claims.ClaimTypes.Role
+    };
+  });
+}
+```
 
 <br>
 
