@@ -15,11 +15,9 @@ This article explains how to secure an ASP.NET Core web API with Microsoft ident
 
 ## **Define app roles**
 
-App roles are treated as application permissions.
-
 1. Go to the **Manifest** of the app registration.
 
-2. Add app roles targeted towards an **Application.**
+2. Add app roles targeted towards an **Application.** These app roles are treated as application permissions.
 
 **Json**
 ```json
