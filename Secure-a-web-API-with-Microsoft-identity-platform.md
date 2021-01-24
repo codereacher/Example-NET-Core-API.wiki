@@ -106,7 +106,7 @@ public void ConfigureServices(IServiceCollection services)
 
 <br>
 
-## **Verify app roles**
+## **Add role checks**
 
 1. Go to a **Controller** of the web API.
 
