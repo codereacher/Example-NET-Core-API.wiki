@@ -10,9 +10,9 @@ Use NuGet Package Manager to install **Microsoft.EntityFrameworkCore.SqlServer**
 
 ## **Add connection string**
 
-Go to the **appsettings.json** file and add the connection string for the SQL database. 
+In the **appsettings.json** file, add the connection string for the SQL database. 
 
-In the example below, CompanyDb is the name of the connection string.
+In the example below, CompanyDb is the name of the connection string. The connection is for the Company database.
 
 **Json**
 ```json
@@ -28,7 +28,7 @@ In the example below, CompanyDb is the name of the connection string.
 
 2. In the directory that was created in the previous step, create a data model class file based on a table in SQL database.
 
-In the example below, the DbEmployee class file is based on an Employee table.
+In the example below, the DbEmployee class file is based on an Employee table from the Company database.
 
 **C#**
 ```c#
@@ -51,7 +51,9 @@ namespace Company.API.Models.Data
 ```
 <br>
 
-3. Create the context class file. Include the data model class and the table name it is based on.
+3. Create the context class file using the name of the database. Include the data model class and the table name it is based on.
+
+In the example below, the CompanyDbContext is based on the Company database. The data model class DbEmployee and Employee table are used for model building. 
 
 **C#**
 ```c#
@@ -75,6 +77,18 @@ namespace Company.API.Models.Data
 }
 ```
 <br>
-<br>
 
-More info to be added...
+## **Configure service**
+In the **Startup.cs** file, add a reference to Entity Framework Core and configure the SQL Server provider.
+
+In the example below, the CompanyDbContext and CompanyDb connection string are used for configuration. 
+
+**C#**
+```c#
+using Microsoft.EntityFrameworkCore;
+
+public IServiceProvider ConfigureServices(IServiceCollection services)        
+{
+    services.AddDbContext<CompanyDbContext>(options => options.UseSqlServer(Configuration.GetConnectionString("CompanyDb")));
+}
+```
