@@ -53,7 +53,7 @@ namespace Company.API.Models.Data
 
 3. Create the context class file using the name of the database. Include the data model class and the table name it is based on.
 
-In the example below, the CompanyDbContext is based on the Company database. The data model class DbEmployee and Employee table are used for model building. 
+In the example below, the CompanyDbContext is based on the Company database. The data model class DbEmployee and the Employee table name are used for model building. 
 
 **C#**
 ```c#
