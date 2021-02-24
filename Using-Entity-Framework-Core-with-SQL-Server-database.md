@@ -81,7 +81,7 @@ namespace Company.API.Models.Data
 ## **Configure service**
 In the **Startup.cs** file, add a reference to Entity Framework Core and configure the SQL Server provider.
 
-In the example below, the CompanyDbContext and CompanyDb connection string are used for configuration. 
+In the example below, the CompanyDbContext and CompanyDb connection string are used for the configuration. 
 
 **C#**
 ```c#
@@ -91,4 +91,17 @@ public IServiceProvider ConfigureServices(IServiceCollection services)
 {
     services.AddDbContext<CompanyDbContext>(options => options.UseSqlServer(Configuration.GetConnectionString("CompanyDb")));
 }
+```
+<br>
+
+## **Query the database**
+The context class can be used in the data access layer of the web API to query the SQL database.
+
+In the example below, the context class is used to query for employees having a specific ID.
+
+**C#**
+```c#
+CompanyDbContext _context;
+
+var employees = _context.Employees.Where(x => x.ID == empId);
 ```
