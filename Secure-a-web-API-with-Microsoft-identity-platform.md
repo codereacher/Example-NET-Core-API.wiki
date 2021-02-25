@@ -80,6 +80,9 @@ This article explains how to secure an ASP.NET Core web API with Microsoft ident
 **C#**
 ```C#
 using Microsoft.AspNetCore.Authentication.JwtBearer;
+using Microsoft.IdentityModel.Tokens;
+
+IConfiguration _configuration;
 
 public void ConfigureServices(IServiceCollection services)
 {
