@@ -24,9 +24,7 @@ In the example below, CompanyDb is the name of the connection string. The connec
 
 ## **Create data model and context class files**
 
-1. Create a "/Model/Data" directory in the project.
-
-2. In the directory that was created in the previous step, create a data model class file based on a table in SQL database.
+Create a "/Model/Data" directory in the project. Within the directory, create a data model class file based on a table in SQL database.
 
 In the example below, the DbEmployee class file is based on an Employee table from the Company database.
 
@@ -51,7 +49,7 @@ namespace Company.API.Models.Data
 ```
 <br>
 
-3. Create the context class file using the name of the database. Include the data model class and the table name it is based on.
+Create the context class file using the name of the database. Include the data model class and the table name it is based on.
 
 In the example below, the CompanyDbContext is based on the Company database. The data model class DbEmployee and the Employee table name are used for model building. 
 
