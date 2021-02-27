@@ -1,10 +1,10 @@
-This article explains how to set up an ASP.NET Core web API to use Entity Framework (EF) Core with SQL Server database.
+This article explains how to set up an ASP.NET Core API to use Entity Framework (EF) Core with SQL Server database.
 <br>
 <br>
 
 ## **Install Entity Framework Core SQL Server provider**
 
-Use NuGet Package Manager to install **Microsoft.EntityFrameworkCore.SqlServer** in the web API project.
+Use NuGet Package Manager to install **Microsoft.EntityFrameworkCore.SqlServer** in the project.
 <br>
 <br>
 
@@ -24,7 +24,7 @@ In the example below, CompanyDb is the name of the connection string. The connec
 
 ## **Create data model and context class files**
 
-1. Create a "/Model/Data" directory in the web API project.
+1. Create a "/Model/Data" directory in the project.
 
 2. In the directory that was created in the previous step, create a data model class file based on a table in SQL database.
 
@@ -78,10 +78,8 @@ namespace Company.API.Models.Data
 ```
 <br>
 
-## **Configure SQL Server provider
-
-**
-In the **Startup.cs** file, configure the SQL Server provider.
+## **Configure SQL Server provider**
+In the **Startup.cs** file, configure the SQL Server provider with the context class and connection string.
 
 In the example below, the CompanyDbContext and CompanyDb connection string are used in the configuration. 
 
@@ -97,7 +95,7 @@ public IServiceProvider ConfigureServices(IServiceCollection services)
 <br>
 
 ## **Query database**
-The context class can be used in the data access layer of the web API to query the SQL database.
+The context class can be used in the data access layer of the project to query the SQL database.
 
 In the example below, the context class is used to query for employees having a specific ID.
 
