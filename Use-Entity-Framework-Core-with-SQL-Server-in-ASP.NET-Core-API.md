@@ -78,7 +78,9 @@ namespace Company.API.Models.Data
 ```
 <br>
 
-## **Configure service**
+## **Configure SQL Server provider
+
+**
 In the **Startup.cs** file, configure the SQL Server provider.
 
 In the example below, the CompanyDbContext and CompanyDb connection string are used in the configuration. 
@@ -94,7 +96,7 @@ public IServiceProvider ConfigureServices(IServiceCollection services)
 ```
 <br>
 
-## **Query the database**
+## **Query database**
 The context class can be used in the data access layer of the web API to query the SQL database.
 
 In the example below, the context class is used to query for employees having a specific ID.
