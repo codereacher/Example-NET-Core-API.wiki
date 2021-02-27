@@ -22,7 +22,7 @@ In the example below, CompanyDb is the name of the connection string. The connec
 ```
 <br>
 
-## **Create class files**
+## **Create data model and context class files**
 
 1. Create a "/Model/Data" directory in the web API project.
 
@@ -79,9 +79,9 @@ namespace Company.API.Models.Data
 <br>
 
 ## **Configure service**
-In the **Startup.cs** file, add a reference to Entity Framework Core and configure the SQL Server provider.
+In the **Startup.cs** file, configure the SQL Server provider.
 
-In the example below, the CompanyDbContext and CompanyDb connection string are used for the configuration. 
+In the example below, the CompanyDbContext and CompanyDb connection string are used in the configuration. 
 
 **C#**
 ```c#
